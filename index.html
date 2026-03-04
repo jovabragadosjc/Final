@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Michael Bragado | Personal Profile</title>
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        /* Body */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Floating background circles */
+        body::before,
+        body::after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 0;
+        }
+        body::before { top: -100px; left: -100px; }
+        body::after { bottom: -100px; right: -100px; }
+
+        /* Main Container */
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 850px;
+            padding: 50px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+            color: #ffffff;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        /* Header */
+        header { text-align: center; margin-bottom: 40px; }
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #ffffff, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tagline {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        /* Cards */
+        .card {
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 15px;
+            background: rgba(255,255,255,0.1);
+            transition: all 0.4s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(255,255,255,0.2);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .card h2 {
+            margin-bottom: 15px;
+            font-weight: 600;
+            font-size: 1.5rem;
+            border-left: 4px solid #ffd700;
+            padding-left: 10px;
+        }
+        .card p { line-height: 1.7; font-weight: 300; }
+
+        /* Skills */
+        .skills {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .skills li {
+            padding: 10px 18px;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ffd700, #ffb347);
+            color: #333;
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .skills li:hover {
+            transform: scale(1.1);
+            background: linear-gradient(45deg, #ffffff, #ffd700);
+        }
+
+        /* Contact */
+        .contact p { margin: 10px 0; font-weight: 400; }
+
+        /* Footer */
+        footer { text-align: center; margin-top: 30px; font-size: 0.85rem; opacity: 0.8; }
+
+        /* Fade Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container { padding: 30px; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>John Michael Bragado</h1>
+            <p class="tagline">Second Year IT Student na pogi</p>
+        </header>
+
+        <!-- About -->
+        <section class="card">
+            <h2>About Me</h2>
+            <p>
+                Hi! I'm John Michael Bragado, a passionate second-year Information Technology student.
+                I enjoy learning about programming, web development, and emerging technologies.
+                I am dedicated to improving my technical skills and building projects that solve real-world problems.
+                My goal is to become a skilled IT professional who can contribute to innovative and impactful solutions.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section class="card">
+            <h2>Skills</h2>
+            <ul class="skills">
+                <li>HTML & CSS</li>
+                <li>JavaScript Basics</li>
+                <li>Python Programming</li>
+                <li>Basic Networking</li>
+                <li>Database Management (MySQL)</li>
+                <li>Problem Solving</li>
+                <li>Team Collaboration</li>
+            </ul>
+        </section>
+
+        <!-- Contact -->
+        <section class="card contact">
+            <h2>Contact Information</h2>
+            <p><strong>Phone:</strong> 09557236883</p>
+            <p><strong>Address:</strong> Madreselva, Roxas, Quezon City</p>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 John Michael Bragado | Personal Portfolio</p>
+        </footer>
+    </div>
+
+</body>
+</html>
